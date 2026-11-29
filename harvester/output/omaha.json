@@ -6,10 +6,10 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-11-28",
-    "tomorrow": "2026-11-28"
+    "today": "2026-11-29",
+    "tomorrow": "2026-11-29"
   },
-  "generatedAt": "2026-11-29T02:51:12.098Z",
+  "generatedAt": "2026-11-29T18:56:13.391Z",
   "counts": {
     "total": 1,
     "today": 1,
@@ -19,8 +19,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "Free Kids Weekend: UNO Campus Recreation and Wellness",
-      "startISO": "2026-11-28T10:00:00-06:00",
-      "date": "2026-11-28",
+      "startISO": "2026-11-29T10:00:00-06:00",
+      "date": "2026-11-29",
       "venue": "Health & Kinesiology",
       "address": "6323 Maverick Plaza, Omaha, NE 68182",
       "location": {
