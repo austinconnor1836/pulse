@@ -9,11 +9,11 @@
     "today": "2026-11-29",
     "tomorrow": "2026-11-29"
   },
-  "generatedAt": "2026-11-29T18:56:13.391Z",
+  "generatedAt": "2026-11-30T03:09:30.052Z",
   "counts": {
-    "total": 1,
-    "today": 1,
-    "tomorrow": 1
+    "total": 2,
+    "today": 2,
+    "tomorrow": 2
   },
   "events": [
     {
@@ -30,6 +30,23 @@
       "url": "https://events.unomaha.edu/event/free-kids-weekend-uno-campus-recreation-and-wellness-5923",
       "summary": "UNO Rec Well is so thankful for all of our students, members, faculty, and staff.\n\n \n\nWe are gifting all UNO faculty, staff, and members of UNO Campus Recreatio",
       "category": "maverick life",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Eat. Watch. Empower.",
+      "startISO": "2026-11-29T12:00:00",
+      "date": "2026-11-29",
+      "venue": "Buffalo Wild Wings",
+      "address": "205 North 76th Street, Omaha, NE 68114",
+      "location": {
+        "lat": 41.2612464,
+        "lng": -96.03048439999999
+      },
+      "url": "https://www.eventbrite.com/e/eat-watch-empower-tickets-2001563254575",
+      "summary": "EAT • WATCH • EMPOWER! Join us every NFL Sunday at BWW & support youth!  Show your Teammate Card.  402-885-9898",
+      "category": "event",
       "free": true,
       "price": "Free"
     }
