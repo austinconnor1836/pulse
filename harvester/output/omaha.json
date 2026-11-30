@@ -6,47 +6,115 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-11-29",
-    "tomorrow": "2026-11-29"
+    "today": "2026-11-30",
+    "tomorrow": "2026-11-30"
   },
-  "generatedAt": "2026-11-30T03:09:30.052Z",
+  "generatedAt": "2026-11-30T23:48:24.006Z",
   "counts": {
-    "total": 2,
-    "today": 2,
-    "tomorrow": 2
+    "total": 6,
+    "today": 6,
+    "tomorrow": 6
   },
   "events": [
     {
       "source": "localist:events.unomaha.edu",
-      "title": "Free Kids Weekend: UNO Campus Recreation and Wellness",
-      "startISO": "2026-11-29T10:00:00-06:00",
-      "date": "2026-11-29",
-      "venue": "Health & Kinesiology",
-      "address": "6323 Maverick Plaza, Omaha, NE 68182",
+      "title": "Library Friends Book Sale ",
+      "startISO": "2026-11-30T09:00:00-06:00",
+      "date": "2026-11-30",
+      "venue": "Dr. C.C. and Mabel L. Criss Library",
+      "address": "6401 University Dr N, Omaha, NE 68182",
       "location": {
-        "lat": 41.256945,
-        "lng": -96.009462
+        "lat": 41.258725,
+        "lng": -96.011467
       },
-      "url": "https://events.unomaha.edu/event/free-kids-weekend-uno-campus-recreation-and-wellness-5923",
-      "summary": "UNO Rec Well is so thankful for all of our students, members, faculty, and staff.\n\n \n\nWe are gifting all UNO faculty, staff, and members of UNO Campus Recreatio",
-      "category": "maverick life",
+      "url": "https://events.unomaha.edu/event/library_friends_book_sale",
+      "summary": "November 30 - December 6\n\n \n\nPaperbacks & Media - $2 | Hardcovers - $4\n\nSpecially priced items will also be available for purchase.\n\n \n\nThe sale is located on t",
+      "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
+      "startISO": "2026-11-30T10:00:00-06:00",
+      "date": "2026-11-30",
+      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
+      "address": "6505 University Dr S, Omaha, NE 68182",
+      "location": {
+        "lat": 41.257991,
+        "lng": -96.012539
+      },
+      "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions",
+      "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
+      "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions BFA STUDENT TALKS",
+      "startISO": "2026-11-30T12:00:00-06:00",
+      "date": "2026-11-30",
+      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
+      "address": "6505 University Dr S, Omaha, NE 68182",
+      "location": {
+        "lat": 41.257991,
+        "lng": -96.012539
+      },
+      "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions-talks",
+      "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
+      "category": "lecture/conference",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "Spend a Pizza Your Monday with SLI",
+      "startISO": "2026-11-30T12:00:00-06:00",
+      "date": "2026-11-30",
+      "venue": "Milo Bail Student Center",
+      "address": "6203 University Dr N, Omaha, NE 68182",
+      "location": {
+        "lat": 41.258824,
+        "lng": -96.008593
+      },
+      "url": "https://events.unomaha.edu/event/spend-a-pizza-your-monday-with-sli-4710",
+      "summary": "Spend Your Monday with SLI! 🍕\n\n \n\nKick off your week with good vibes, great people, and FREE pizza! Stop by and hang out with SLI for an afternoon filled with ",
+      "category": "event",
       "free": true,
       "price": "Free"
     },
     {
       "source": "eventbrite",
-      "title": "Eat. Watch. Empower.",
-      "startISO": "2026-11-29T12:00:00",
-      "date": "2026-11-29",
-      "venue": "Buffalo Wild Wings",
-      "address": "205 North 76th Street, Omaha, NE 68114",
+      "title": "Omaha - JumpStart to Generational Wealth thru Real Estate Investing",
+      "startISO": "2026-11-30T19:00:00",
+      "date": "2026-11-30",
+      "venue": "Omaha",
+      "address": "ONLINE, Omaha, NE 61808",
       "location": {
-        "lat": 41.2612464,
-        "lng": -96.03048439999999
+        "lat": 41.2565369,
+        "lng": -95.9345034
       },
-      "url": "https://www.eventbrite.com/e/eat-watch-empower-tickets-2001563254575",
-      "summary": "EAT • WATCH • EMPOWER! Join us every NFL Sunday at BWW & support youth!  Show your Teammate Card.  402-885-9898",
-      "category": "event",
+      "url": "https://www.eventbrite.com/e/omaha-jumpstart-to-generational-wealth-thru-real-estate-investing-tickets-2005414842779",
+      "summary": "Are you in control of your time, finances, and schedule? Are you wanting to become time and financially flexible?",
+      "category": "real estate",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "OMAHA -UNLEASH YOUR POTENTIAL THROUGH REAL ESTATE INVESTMENT EDUCATION",
+      "startISO": "2026-11-30T20:00:00",
+      "date": "2026-11-30",
+      "venue": "OHAMA- Link will be given with confirmation",
+      "address": "ONLINE, OHAMA, NE 68102",
+      "location": {
+        "lat": 41.2661075,
+        "lng": -95.93304549999999
+      },
+      "url": "https://www.eventbrite.com/e/omaha-unleash-your-potential-through-real-estate-investment-education-tickets-2004748420492",
+      "summary": "It's Not a webinar with generic tips, this is a Masterclass designed for entrepreneurs and business owners ready to invest in themselves,",
+      "category": "other",
       "free": true,
       "price": "Free"
     }
