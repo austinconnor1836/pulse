@@ -6,21 +6,21 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-11-30",
-    "tomorrow": "2026-11-30"
+    "today": "2026-12-01",
+    "tomorrow": "2026-12-01"
   },
-  "generatedAt": "2026-11-30T23:48:24.006Z",
+  "generatedAt": "2026-12-01T10:25:27.951Z",
   "counts": {
-    "total": 6,
-    "today": 6,
-    "tomorrow": 6
+    "total": 2,
+    "today": 2,
+    "tomorrow": 2
   },
   "events": [
     {
       "source": "localist:events.unomaha.edu",
       "title": "Library Friends Book Sale ",
-      "startISO": "2026-11-30T09:00:00-06:00",
-      "date": "2026-11-30",
+      "startISO": "2026-12-01T07:00:00-06:00",
+      "date": "2026-12-01",
       "venue": "Dr. C.C. and Mabel L. Criss Library",
       "address": "6401 University Dr N, Omaha, NE 68182",
       "location": {
@@ -36,8 +36,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
-      "startISO": "2026-11-30T10:00:00-06:00",
-      "date": "2026-11-30",
+      "startISO": "2026-12-01T10:00:00-06:00",
+      "date": "2026-12-01",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
@@ -47,74 +47,6 @@
       "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions",
       "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
       "category": "exhibit",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "localist:events.unomaha.edu",
-      "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions BFA STUDENT TALKS",
-      "startISO": "2026-11-30T12:00:00-06:00",
-      "date": "2026-11-30",
-      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
-      "address": "6505 University Dr S, Omaha, NE 68182",
-      "location": {
-        "lat": 41.257991,
-        "lng": -96.012539
-      },
-      "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions-talks",
-      "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
-      "category": "lecture/conference",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "localist:events.unomaha.edu",
-      "title": "Spend a Pizza Your Monday with SLI",
-      "startISO": "2026-11-30T12:00:00-06:00",
-      "date": "2026-11-30",
-      "venue": "Milo Bail Student Center",
-      "address": "6203 University Dr N, Omaha, NE 68182",
-      "location": {
-        "lat": 41.258824,
-        "lng": -96.008593
-      },
-      "url": "https://events.unomaha.edu/event/spend-a-pizza-your-monday-with-sli-4710",
-      "summary": "Spend Your Monday with SLI! 🍕\n\n \n\nKick off your week with good vibes, great people, and FREE pizza! Stop by and hang out with SLI for an afternoon filled with ",
-      "category": "event",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Omaha - JumpStart to Generational Wealth thru Real Estate Investing",
-      "startISO": "2026-11-30T19:00:00",
-      "date": "2026-11-30",
-      "venue": "Omaha",
-      "address": "ONLINE, Omaha, NE 61808",
-      "location": {
-        "lat": 41.2565369,
-        "lng": -95.9345034
-      },
-      "url": "https://www.eventbrite.com/e/omaha-jumpstart-to-generational-wealth-thru-real-estate-investing-tickets-2005414842779",
-      "summary": "Are you in control of your time, finances, and schedule? Are you wanting to become time and financially flexible?",
-      "category": "real estate",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "OMAHA -UNLEASH YOUR POTENTIAL THROUGH REAL ESTATE INVESTMENT EDUCATION",
-      "startISO": "2026-11-30T20:00:00",
-      "date": "2026-11-30",
-      "venue": "OHAMA- Link will be given with confirmation",
-      "address": "ONLINE, OHAMA, NE 68102",
-      "location": {
-        "lat": 41.2661075,
-        "lng": -95.93304549999999
-      },
-      "url": "https://www.eventbrite.com/e/omaha-unleash-your-potential-through-real-estate-investment-education-tickets-2004748420492",
-      "summary": "It's Not a webinar with generic tips, this is a Masterclass designed for entrepreneurs and business owners ready to invest in themselves,",
-      "category": "other",
       "free": true,
       "price": "Free"
     }
