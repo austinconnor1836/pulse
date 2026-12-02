@@ -6,21 +6,21 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-01",
-    "tomorrow": "2026-12-01"
+    "today": "2026-12-02",
+    "tomorrow": "2026-12-02"
   },
-  "generatedAt": "2026-12-01T10:25:27.951Z",
+  "generatedAt": "2026-12-02T08:21:03.589Z",
   "counts": {
-    "total": 2,
-    "today": 2,
-    "tomorrow": 2
+    "total": 3,
+    "today": 3,
+    "tomorrow": 3
   },
   "events": [
     {
       "source": "localist:events.unomaha.edu",
       "title": "Library Friends Book Sale ",
-      "startISO": "2026-12-01T07:00:00-06:00",
-      "date": "2026-12-01",
+      "startISO": "2026-12-02T07:00:00-06:00",
+      "date": "2026-12-02",
       "venue": "Dr. C.C. and Mabel L. Criss Library",
       "address": "6401 University Dr N, Omaha, NE 68182",
       "location": {
@@ -36,8 +36,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
-      "startISO": "2026-12-01T10:00:00-06:00",
-      "date": "2026-12-01",
+      "startISO": "2026-12-02T10:00:00-06:00",
+      "date": "2026-12-02",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
@@ -47,6 +47,23 @@
       "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions",
       "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
       "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "Career Services Headshot Studio Pop-In",
+      "startISO": "2026-12-02T11:00:00-06:00",
+      "date": "2026-12-02",
+      "venue": "Eppley Administration Building",
+      "address": "6001 University Dr N, Omaha, NE 68182",
+      "location": {
+        "lat": 41.259064,
+        "lng": -96.007349
+      },
+      "url": "https://events.unomaha.edu/event/career-services-headshot-studio-pop-in-3576",
+      "summary": "First impressions matter. Visit our Headshot Studio Pop-Up to get a professional-quality photo that helps you stand out in job searches, internships, and networ",
+      "category": "education/training",
       "free": true,
       "price": "Free"
     }
