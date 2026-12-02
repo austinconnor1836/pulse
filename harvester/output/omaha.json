@@ -9,11 +9,11 @@
     "today": "2026-12-02",
     "tomorrow": "2026-12-02"
   },
-  "generatedAt": "2026-12-02T08:21:03.589Z",
+  "generatedAt": "2026-12-02T17:15:35.300Z",
   "counts": {
-    "total": 3,
-    "today": 3,
-    "tomorrow": 3
+    "total": 15,
+    "today": 15,
+    "tomorrow": 15
   },
   "events": [
     {
@@ -30,6 +30,91 @@
       "url": "https://events.unomaha.edu/event/library_friends_book_sale",
       "summary": "November 30 - December 6\n\n \n\nPaperbacks & Media - $2 | Hardcovers - $4\n\nSpecially priced items will also be available for purchase.\n\n \n\nThe sale is located on t",
       "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "No More Starbucks Lounges, Head To a Private Office, No Commitment Needed!",
+      "startISO": "2026-12-02T09:00:00",
+      "date": "2026-12-02",
+      "venue": "2111 S 67th St",
+      "address": "2111 South 67th Street, Omaha, NE 68106",
+      "location": {
+        "lat": 41.2396081,
+        "lng": -96.01422649999999
+      },
+      "url": "https://www.eventbrite.com/e/no-more-starbucks-lounges-head-to-a-private-office-no-commitment-needed-tickets-1979872176978",
+      "summary": "Grab your free private office spot with zero commitment—come check it out in person!",
+      "category": "real estate",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Zero Cost Coworking Desk, No Commitment Required!",
+      "startISO": "2026-12-02T09:00:00",
+      "date": "2026-12-02",
+      "venue": "1303 S 72nd St",
+      "address": "1303 South 72nd Street Suite 209, Omaha, NE 68106",
+      "location": {
+        "lat": 41.2463221,
+        "lng": -96.02298859999999
+      },
+      "url": "https://www.eventbrite.com/e/zero-cost-coworking-desk-no-commitment-required-tickets-1979871576181",
+      "summary": "Try us out for a day! Experience the vibe, the perks, and the amazing workspace we offer! FREE trial, FULL experience, and ZERO pressure!",
+      "category": "startups & small business",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Aligning Passion with Profession:  Your Soul's Journey - Omaha",
+      "startISO": "2026-12-02T10:00:00",
+      "date": "2026-12-02",
+      "venue": "Omaha, NE, USA",
+      "address": "Virtual via Zoom, Omaha, NE 68007",
+      "location": {
+        "lat": 41.3758933,
+        "lng": -96.17391160000001
+      },
+      "url": "https://www.eventbrite.com/e/aligning-passion-with-profession-your-souls-journey-omaha-tickets-2002461680792",
+      "summary": "Discover the exciting path to fulfilling work that nourishes your spirit as we dive deep into aligning your passion with your profession.",
+      "category": "career",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "First Student Council Bluffs - Walk-in Wednesdays",
+      "startISO": "2026-12-02T10:00:00",
+      "date": "2026-12-02",
+      "venue": "13698 S 193rd Cir",
+      "address": "13698 South 193rd Circle, Council Bluffs, IA 51503",
+      "location": {
+        "lat": 41.2141715,
+        "lng": -95.8156532
+      },
+      "url": "https://www.eventbrite.com/e/first-student-council-bluffs-walk-in-wednesdays-tickets-2004376397762",
+      "summary": "Join us in Council Bluffs for Walk-in Wednesdays - an informative event where you can meet our team, tour our facilities, and learn more!",
+      "category": "city/town",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "First Student Plattsmouth, NE - Walk-in Wednesdays",
+      "startISO": "2026-12-02T10:00:00",
+      "date": "2026-12-02",
+      "venue": "1100 Race St",
+      "address": "1100 Race Street, Plattsmouth, NE 68048",
+      "location": {
+        "lat": 40.9886944,
+        "lng": -95.8941704
+      },
+      "url": "https://www.eventbrite.com/e/first-student-plattsmouth-ne-walk-in-wednesdays-tickets-2004790017911",
+      "summary": "Join us in Plattsmouth for Walk-in Wednesdays - an informative event where you can meet our team, tour our facilities, and learn more!",
+      "category": "city/town",
       "free": true,
       "price": "Free"
     },
@@ -64,6 +149,125 @@
       "url": "https://events.unomaha.edu/event/career-services-headshot-studio-pop-in-3576",
       "summary": "First impressions matter. Visit our Headshot Studio Pop-Up to get a professional-quality photo that helps you stand out in job searches, internships, and networ",
       "category": "education/training",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Noonshiners Toastmasters Club Meeting",
+      "startISO": "2026-12-02T12:00:00",
+      "date": "2026-12-02",
+      "venue": "Noonshiners Toastmasters Club",
+      "address": "2201 South 132nd Street, Omaha, NE 68144",
+      "location": {
+        "lat": 41.2383091,
+        "lng": -96.118719
+      },
+      "url": "https://www.eventbrite.com/e/noonshiners-toastmasters-club-meeting-tickets-1985146468526",
+      "summary": "Come check out this Millard-area Toastmasters Club: Noonshiners. We meet each Wednesday at 12 p.m. / Noon. All are welcome!!",
+      "category": "career",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "A Sensory Friendly Mr. & Mrs. Claus Experience | Elkhorn Bloomwell",
+      "startISO": "2026-12-02T16:30:00",
+      "date": "2026-12-02",
+      "venue": "Bloomwell Autism Therapy - Elkhorn",
+      "address": "613 North 204th Avenue, Omaha, NE 68022",
+      "location": {
+        "lat": 41.26382280000001,
+        "lng": -96.2371222
+      },
+      "url": "https://www.eventbrite.com/e/a-sensory-friendly-mr-mrs-claus-experience-elkhorn-bloomwell-tickets-2004340381035",
+      "summary": "Celebrate Christmas at your own pace with Mr. & Mrs. Claus, sensory play, festive activities, and magical holiday memories at Bloomwell!",
+      "category": "christmas",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Year End - Latina Professionals Networking Event",
+      "startISO": "2026-12-02T18:00:00",
+      "date": "2026-12-02",
+      "venue": "Unity Title Group",
+      "address": "5723 F Street, Omaha, NE 68117",
+      "location": {
+        "lat": 41.2191543,
+        "lng": -96.0022219
+      },
+      "url": "https://www.eventbrite.com/e/year-end-latina-professionals-networking-event-tickets-2004827500021",
+      "summary": "Lets gather and celebrate once more. Sponsored by AXNT Insurance & Unity Title Group. Special guests: Lumbre Cafe & QA Studios",
+      "category": "career",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Broadmoor Hills Resident Yoga",
+      "startISO": "2026-12-02T18:00:00",
+      "date": "2026-12-02",
+      "venue": "Broadmoor Hills",
+      "address": "18510 Capitol Court, Omaha, NE 68022",
+      "location": {
+        "lat": 41.2608652,
+        "lng": -96.20334470000002
+      },
+      "url": "https://www.eventbrite.com/e/broadmoor-hills-resident-yoga-tickets-2003633399434",
+      "summary": "Studio Two x Broadmoor Hills Resident Yoga - Recurring Link to book!",
+      "category": "event",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Strategic Charitable Giving",
+      "startISO": "2026-12-02T18:30:00",
+      "date": "2026-12-02",
+      "venue": "13815 FNB Pkwy suite 400",
+      "address": "13815 FNB Parkway #suite 400, Omaha, NE 68154",
+      "location": {
+        "lat": 41.2653183,
+        "lng": -96.1316093
+      },
+      "url": "https://www.eventbrite.com/e/strategic-charitable-giving-tickets-2004484963485",
+      "summary": "Maximize your impact! Learn strategic, tax-smart ways to give to charity while aligning with your financial goals.",
+      "category": "finance",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Music Bingo!",
+      "startISO": "2026-12-02T19:00:00",
+      "date": "2026-12-02",
+      "venue": "Hurrdat Sports Bar & Grill",
+      "address": "12744 Westport Parkway, La Vista, NE 68138",
+      "location": {
+        "lat": 41.1787512,
+        "lng": -96.1133256
+      },
+      "url": "https://www.eventbrite.com/e/music-bingo-tickets-1251810973319",
+      "summary": "Join us for a fun filled night of music bingo at Hurrdat Sports Bar and Grill! Jam to music and mark off squares on your bingo card to win!",
+      "category": "other",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Regional Comedy Showcase - Presented by Quik Draw Comedy at Chateau Vin",
+      "startISO": "2026-12-02T21:00:00",
+      "date": "2026-12-02",
+      "venue": "Chateau Vin",
+      "address": "220 South 31st Avenue #Apartment 3108, Omaha, NE 68131",
+      "location": {
+        "lat": 41.25803519999999,
+        "lng": -95.95979179999999
+      },
+      "url": "https://www.eventbrite.com/e/regional-comedy-showcase-presented-by-quik-draw-comedy-at-chateau-vin-tickets-2003945975357",
+      "summary": "Get ready to laugh out loud with the funniest regional comics bringing their best jokes to the stage!",
+      "category": "comedy",
       "free": true,
       "price": "Free"
     }
