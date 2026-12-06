@@ -6,10 +6,10 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-05",
-    "tomorrow": "2026-12-05"
+    "today": "2026-12-06",
+    "tomorrow": "2026-12-06"
   },
-  "generatedAt": "2026-12-06T02:59:15.065Z",
+  "generatedAt": "2026-12-06T18:57:22.367Z",
   "counts": {
     "total": 1,
     "today": 1,
@@ -19,8 +19,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "Library Friends Book Sale ",
-      "startISO": "2026-12-05T09:00:00-06:00",
-      "date": "2026-12-05",
+      "startISO": "2026-12-06T12:00:00-06:00",
+      "date": "2026-12-06",
       "venue": "Dr. C.C. and Mabel L. Criss Library",
       "address": "6401 University Dr N, Omaha, NE 68182",
       "location": {
