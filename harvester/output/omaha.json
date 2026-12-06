@@ -9,11 +9,11 @@
     "today": "2026-12-05",
     "tomorrow": "2026-12-05"
   },
-  "generatedAt": "2026-12-05T18:59:48.247Z",
+  "generatedAt": "2026-12-06T02:59:15.065Z",
   "counts": {
-    "total": 7,
-    "today": 7,
-    "tomorrow": 7
+    "total": 1,
+    "today": 1,
+    "tomorrow": 1
   },
   "events": [
     {
@@ -30,108 +30,6 @@
       "url": "https://events.unomaha.edu/event/library_friends_book_sale",
       "summary": "November 30 - December 6\n\n \n\nPaperbacks & Media - $2 | Hardcovers - $4\n\nSpecially priced items will also be available for purchase.\n\n \n\nThe sale is located on t",
       "category": "exhibit",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Free Kids Event: Holiday Gift-Making Featuring OOLY® (Omaha)",
-      "startISO": "2026-12-05T11:00:00",
-      "date": "2026-12-05",
-      "venue": "Lakeshore Learning",
-      "address": "12005 W. Center Rd., Omaha, NE 68144",
-      "location": {
-        "lat": 41.232777,
-        "lng": -96.10170900000003
-      },
-      "url": "https://www.eventbrite.com/e/free-kids-event-holiday-gift-making-featuring-ooly-omaha-tickets-2004911772081",
-      "summary": "Craft keepsake gifts, enjoy hands-on activities & more! Ages 3+. Children must be accompanied by an adult.",
-      "category": "children & youth ",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "SAVINA Artistry SIP + SHOP",
-      "startISO": "2026-12-05T11:00:00",
-      "date": "2026-12-05",
-      "venue": "Savina Artistry Salon & Spa",
-      "address": "695 North 132nd Street, Omaha, NE 68154",
-      "location": {
-        "lat": 41.2651769,
-        "lng": -96.11678769999997
-      },
-      "url": "https://www.eventbrite.com/e/savina-artistry-sip-shop-tickets-2004929754868",
-      "summary": "Enjoy specialty drinks and desserts while shopping unique accessories & Exclusive offers! Swag Bags, Giveaways + Beauty Refresh and more!",
-      "category": "fine art",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Millwork Winter Market",
-      "startISO": "2026-12-05T12:00:00",
-      "date": "2026-12-05",
-      "venue": "1229 Millwork Ave",
-      "address": "1229 Millwork Avenue, Omaha, NE 68102",
-      "location": {
-        "lat": 41.2702907,
-        "lng": -95.93233769999999
-      },
-      "url": "https://www.eventbrite.com/e/millwork-winter-market-tickets-2004264281419",
-      "summary": "An event focused on local makers, artists, and more! Come hang out with the Grinch, grab a drink, and finish your holiday shopping!",
-      "category": "other",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "16th Annual Christmas in the Village at 24th & Lake",
-      "startISO": "2026-12-05T12:00:00",
-      "date": "2026-12-05",
-      "venue": "In the Village at 24th & Lake (Between  24th & Ohio - 24th & Burdette)",
-      "address": "2401 N Lake Street, Omaha, NE 68111",
-      "location": {
-        "lat": 41.2812866,
-        "lng": -95.9472825
-      },
-      "url": "https://www.eventbrite.com/e/16th-annual-christmas-in-the-village-at-24th-lake-tickets-1981386173382",
-      "summary": "Celebrate the season at Christmas in the Village, a beloved holiday tradition at 24th & Lake that brings families, friends, and neighbors!",
-      "category": "christmas",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Temple Trip (Baptism) (1pm)",
-      "startISO": "2026-12-05T13:00:00",
-      "date": "2026-12-05",
-      "venue": "Winter Quarters Nebraska Temple",
-      "address": "8283 N 34th St, Omaha, NE 68112",
-      "location": {
-        "lat": 41.3341039,
-        "lng": -95.9662043
-      },
-      "url": "https://www.eventbrite.com/e/temple-trip-baptism-1pm-tickets-2005818568333",
-      "summary": "Temple Trip (Baptism) (1pm)",
-      "category": "religious/spiritual",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Elmwood Christmas Party",
-      "startISO": "2026-12-05T17:00:00",
-      "date": "2026-12-05",
-      "venue": "The Church of Jesus Christ of Latter-day Saints",
-      "address": "11027 Martha Street, Omaha, NE 68144",
-      "location": {
-        "lat": 41.237226411493246,
-        "lng": -96.08391669400007
-      },
-      "url": "https://www.eventbrite.com/e/elmwood-christmas-party-tickets-2005598526181",
-      "summary": "Elmwood Christmas Party",
-      "category": "religious/spiritual",
       "free": true,
       "price": "Free"
     }
