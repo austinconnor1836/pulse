@@ -6,30 +6,81 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-06",
-    "tomorrow": "2026-12-06"
+    "today": "2026-12-07",
+    "tomorrow": "2026-12-07"
   },
-  "generatedAt": "2026-12-07T03:00:53.534Z",
+  "generatedAt": "2026-12-08T00:09:24.096Z",
   "counts": {
-    "total": 1,
-    "today": 1,
-    "tomorrow": 1
+    "total": 4,
+    "today": 4,
+    "tomorrow": 4
   },
   "events": [
     {
       "source": "localist:events.unomaha.edu",
-      "title": "Library Friends Book Sale ",
-      "startISO": "2026-12-06T12:00:00-06:00",
-      "date": "2026-12-06",
-      "venue": "Dr. C.C. and Mabel L. Criss Library",
-      "address": "6401 University Dr N, Omaha, NE 68182",
+      "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
+      "startISO": "2026-12-07T10:00:00-06:00",
+      "date": "2026-12-07",
+      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
+      "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
-        "lat": 41.258725,
-        "lng": -96.011467
+        "lat": 41.257991,
+        "lng": -96.012539
       },
-      "url": "https://events.unomaha.edu/event/library_friends_book_sale",
-      "summary": "November 30 - December 6\n\n \n\nPaperbacks & Media - $2 | Hardcovers - $4\n\nSpecially priced items will also be available for purchase.\n\n \n\nThe sale is located on t",
+      "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions",
+      "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
       "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "Japanese Culture Workshop",
+      "startISO": "2026-12-07T10:00:00-06:00",
+      "date": "2026-12-07",
+      "venue": "Arts and Sciences Hall",
+      "address": "222 University Dr E, Omaha, NE 68182",
+      "location": {
+        "lat": 41.258069,
+        "lng": -96.005967
+      },
+      "url": "https://events.unomaha.edu/event/japanese-culture-workshop-2990",
+      "summary": "🗾Japanese Culture Workshop ✨\n\nCome take a mental break by creating Chigiri-e Paper Torn Art!  \n\nEveryone is welcome to join in the fun, come and go as you plea",
+      "category": "maverick life",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions BA ART HISTORY TALKS",
+      "startISO": "2026-12-07T12:00:00-06:00",
+      "date": "2026-12-07",
+      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
+      "address": "6505 University Dr S, Omaha, NE 68182",
+      "location": {
+        "lat": 41.257991,
+        "lng": -96.012539
+      },
+      "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions-talks-9103",
+      "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
+      "category": "lecture/conference",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "De-Stress Fest: Candlelight Yoga and Sound Bowl",
+      "startISO": "2026-12-07T17:30:00-06:00",
+      "date": "2026-12-07",
+      "venue": "Health & Kinesiology",
+      "address": "6323 Maverick Plaza, Omaha, NE 68182",
+      "location": {
+        "lat": 41.256945,
+        "lng": -96.009462
+      },
+      "url": "https://events.unomaha.edu/event/destress-fest-candlelight-yoga-and-sound-bowl",
+      "summary": "Kick off finals week with a relaxing candlelight yoga and sound bowl! Restorative Yoga + Sound Bowl is a gentle, calming class designed to help soften your body",
+      "category": "maverick life",
       "free": true,
       "price": "Free"
     }
