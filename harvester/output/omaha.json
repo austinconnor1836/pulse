@@ -6,21 +6,38 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-08",
-    "tomorrow": "2026-12-08"
+    "today": "2026-12-09",
+    "tomorrow": "2026-12-09"
   },
-  "generatedAt": "2026-12-08T22:08:27.186Z",
+  "generatedAt": "2026-12-09T06:28:06.210Z",
   "counts": {
-    "total": 1,
-    "today": 1,
-    "tomorrow": 1
+    "total": 3,
+    "today": 3,
+    "tomorrow": 3
   },
   "events": [
     {
       "source": "localist:events.unomaha.edu",
+      "title": "Cap Decorating and Commencement Cord Pick-Up",
+      "startISO": "2026-12-09T08:00:00-06:00",
+      "date": "2026-12-09",
+      "venue": "Milo Bail Student Center",
+      "address": "6203 University Dr N, Omaha, NE 68182",
+      "location": {
+        "lat": 41.258824,
+        "lng": -96.008593
+      },
+      "url": "https://events.unomaha.edu/event/cap-decorating-and-commencement-cord-pick-up",
+      "summary": "The SLI Office wants to celebrate your achievement by inviting you to decorate your graduation cap for free and pick up your official commencement cord! We’ll p",
+      "category": "event",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
       "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
-      "startISO": "2026-12-08T10:00:00-06:00",
-      "date": "2026-12-08",
+      "startISO": "2026-12-09T10:00:00-06:00",
+      "date": "2026-12-09",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
@@ -30,6 +47,23 @@
       "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions",
       "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
       "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "MavPro Presents: Late Night Breakfast",
+      "startISO": "2026-12-09T20:00:00-06:00",
+      "date": "2026-12-09",
+      "venue": "Scott Conference Center",
+      "address": "6450 Pine St, Omaha, NE 68106",
+      "location": {
+        "lat": 41.244303,
+        "lng": -96.011924
+      },
+      "url": "https://events.unomaha.edu/event/mavpro-presents-late-night-breakfast",
+      "summary": "Enjoy some breakfast...but at night! French Toast, Eggs, Potatoes, and various drinks, gather up a team, fuel up, play games and win big prizes!\n\n \n\nA mini side",
+      "category": "maverick life",
       "free": true,
       "price": "Free"
     }
