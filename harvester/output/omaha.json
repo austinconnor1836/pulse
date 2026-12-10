@@ -6,10 +6,10 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-09",
-    "tomorrow": "2026-12-09"
+    "today": "2026-12-10",
+    "tomorrow": "2026-12-10"
   },
-  "generatedAt": "2026-12-10T01:10:57.907Z",
+  "generatedAt": "2026-12-10T10:10:50.566Z",
   "counts": {
     "total": 3,
     "today": 3,
@@ -19,8 +19,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "Cap Decorating and Commencement Cord Pick-Up",
-      "startISO": "2026-12-09T08:00:00-06:00",
-      "date": "2026-12-09",
+      "startISO": "2026-12-10T08:00:00-06:00",
+      "date": "2026-12-10",
       "venue": "Milo Bail Student Center",
       "address": "6203 University Dr N, Omaha, NE 68182",
       "location": {
@@ -36,8 +36,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
-      "startISO": "2026-12-09T10:00:00-06:00",
-      "date": "2026-12-09",
+      "startISO": "2026-12-10T10:00:00-06:00",
+      "date": "2026-12-10",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
@@ -52,18 +52,18 @@
     },
     {
       "source": "localist:events.unomaha.edu",
-      "title": "MavPro Presents: Late Night Breakfast",
-      "startISO": "2026-12-09T20:00:00-06:00",
-      "date": "2026-12-09",
-      "venue": "Scott Conference Center",
-      "address": "6450 Pine St, Omaha, NE 68106",
+      "title": "Fulbright Panel",
+      "startISO": "2026-12-10T14:30:00-06:00",
+      "date": "2026-12-10",
+      "venue": "Milo Bail Student Center",
+      "address": "6203 University Dr N, Omaha, NE 68182",
       "location": {
-        "lat": 41.244303,
-        "lng": -96.011924
+        "lat": 41.258824,
+        "lng": -96.008593
       },
-      "url": "https://events.unomaha.edu/event/mavpro-presents-late-night-breakfast",
-      "summary": "Enjoy some breakfast...but at night! French Toast, Eggs, Potatoes, and various drinks, gather up a team, fuel up, play games and win big prizes!\n\n \n\nA mini side",
-      "category": "maverick life",
+      "url": "https://events.unomaha.edu/event/fulbright",
+      "summary": "The Fulbright Progam has given hundreds of thousands of talented and accomplished students, scholars, teachers, artists, and professionals the opportunity to st",
+      "category": "lecture/conference",
       "free": true,
       "price": "Free"
     }
