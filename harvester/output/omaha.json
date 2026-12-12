@@ -6,68 +6,16 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-11",
-    "tomorrow": "2026-12-11"
+    "today": "2026-12-12",
+    "tomorrow": "2026-12-12"
   },
-  "generatedAt": "2026-12-12T03:50:44.374Z",
+  "generatedAt": "2026-12-12T11:43:17.899Z",
   "counts": {
-    "total": 3,
-    "today": 3,
-    "tomorrow": 3
+    "total": 0,
+    "today": 0,
+    "tomorrow": 0
   },
-  "events": [
-    {
-      "source": "localist:events.unomaha.edu",
-      "title": "IS&T Senior Capstone Showcase",
-      "startISO": "2026-12-11T00:00:00-06:00",
-      "date": "2026-12-11",
-      "venue": "Peter Kiewit Institute",
-      "address": "1110 S 67th St, Omaha, NE 68182",
-      "location": {
-        "lat": 41.24714,
-        "lng": -96.016767
-      },
-      "url": "https://events.unomaha.edu/event/ist-senior-capstone-showcase",
-      "summary": "Join the College of Information Science & Technology for the IS&T Capstone and Service Learning Showcase, featuring 37 student projects across computer science,",
-      "category": "exhibit",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "localist:events.unomaha.edu",
-      "title": "Cap Decorating and Commencement Cord Pick-Up",
-      "startISO": "2026-12-11T08:00:00-06:00",
-      "date": "2026-12-11",
-      "venue": "Milo Bail Student Center",
-      "address": "6203 University Dr N, Omaha, NE 68182",
-      "location": {
-        "lat": 41.258824,
-        "lng": -96.008593
-      },
-      "url": "https://events.unomaha.edu/event/cap-decorating-and-commencement-cord-pick-up",
-      "summary": "The SLI Office wants to celebrate your achievement by inviting you to decorate your graduation cap for free and pick up your official commencement cord! We’ll p",
-      "category": "event",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "localist:events.unomaha.edu",
-      "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
-      "startISO": "2026-12-11T10:00:00-06:00",
-      "date": "2026-12-11",
-      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
-      "address": "6505 University Dr S, Omaha, NE 68182",
-      "location": {
-        "lat": 41.257991,
-        "lng": -96.012539
-      },
-      "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions",
-      "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
-      "category": "exhibit",
-      "free": true,
-      "price": "Free"
-    }
-  ],
+  "events": [],
   "evergreen": [
     {
       "title": "Joslyn Art Museum",
