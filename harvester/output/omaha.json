@@ -6,16 +6,153 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-14",
-    "tomorrow": "2026-12-14"
+    "today": "2026-12-15",
+    "tomorrow": "2026-12-15"
   },
-  "generatedAt": "2026-12-14T09:51:20.335Z",
+  "generatedAt": "2026-12-15T08:06:22.278Z",
   "counts": {
-    "total": 0,
-    "today": 0,
-    "tomorrow": 0
+    "total": 8,
+    "today": 8,
+    "tomorrow": 8
   },
-  "events": [],
+  "events": [
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "2027 Spring UNO Art Gallery",
+      "startISO": "2026-12-15T00:00:00-06:00",
+      "date": "2026-12-15",
+      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
+      "address": "6505 University Dr S, Omaha, NE 68182",
+      "location": {
+        "lat": 41.257991,
+        "lng": -96.012539
+      },
+      "url": "https://events.unomaha.edu/event/2027-spring-uno-art-gallery",
+      "summary": "UNO ART GALLERY SPRING SCHEDULE\n\n \n\nJanuary 18–February 12\n\nFar and Near (Ceramics and Sculpture)\n\nIn collaboration with UNL Art Department Faculty and Graduate",
+      "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "Cap Decorating and Commencement Cord Pick-Up",
+      "startISO": "2026-12-15T08:00:00-06:00",
+      "date": "2026-12-15",
+      "venue": "Milo Bail Student Center",
+      "address": "6203 University Dr N, Omaha, NE 68182",
+      "location": {
+        "lat": 41.258824,
+        "lng": -96.008593
+      },
+      "url": "https://events.unomaha.edu/event/cap-decorating-and-commencement-cord-pick-up",
+      "summary": "The SLI Office wants to celebrate your achievement by inviting you to decorate your graduation cap for free and pick up your official commencement cord! We’ll p",
+      "category": "event",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Mortgage Hacks for Realtors",
+      "startISO": "2026-12-15T09:00:00",
+      "date": "2026-12-15",
+      "venue": "Scott Conference Center",
+      "address": "6450 Pine Street, Omaha, NE 68106",
+      "location": {
+        "lat": 41.2441667,
+        "lng": -96.01194439999999
+      },
+      "url": "https://www.eventbrite.com/e/mortgage-hacks-for-realtors-tickets-2004328388164",
+      "summary": "Learn the insider mortgage tricks every Realtor needs to advise  buyers, sellers and current home owners.",
+      "category": "real estate",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Work Different. Work Better. Today Is The Day. Try It Free.",
+      "startISO": "2026-12-15T09:00:00",
+      "date": "2026-12-15",
+      "venue": "2027 Dodge St ste 500",
+      "address": "2027 Dodge Street #ste 500, Omaha, NE 68102",
+      "location": {
+        "lat": 41.25944860000001,
+        "lng": -95.9435268
+      },
+      "url": "https://www.eventbrite.com/e/work-different-work-better-today-is-the-day-try-it-free-tickets-1985099431838",
+      "summary": "Try us out for a day! Experience the vibe, the perks, and the amazing workspace we offer! FREE trial, FULL experience, and ZERO pressure!",
+      "category": "real estate",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "localist:events.unomaha.edu",
+      "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
+      "startISO": "2026-12-15T10:00:00-06:00",
+      "date": "2026-12-15",
+      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
+      "address": "6505 University Dr S, Omaha, NE 68182",
+      "location": {
+        "lat": 41.257991,
+        "lng": -96.012539
+      },
+      "url": "https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions",
+      "summary": "The UNO Art Gallery proudly presents the work of graduating students from the School of the Arts BFA and BASA programs. Admissions to the UNO Art Gallery and al",
+      "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Bunco Night",
+      "startISO": "2026-12-15T18:00:00",
+      "date": "2026-12-15",
+      "venue": "1406 S 13th St",
+      "address": "1406 South 13th Street, Omaha, NE 68108",
+      "location": {
+        "lat": 41.2453612,
+        "lng": -95.9335167
+      },
+      "url": "https://www.eventbrite.com/e/bunco-night-tickets-1981966950502",
+      "summary": "Get ready for an evening of laughs, friendly competition, and lots of dice rolling! Join us every Tuesday for a Bunco Game Night Tournament.",
+      "category": "gaming",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "SUBTO Omaha Meetup: Creative Real Estate Investing Tuesday Oct 20th 7:30pm",
+      "startISO": "2026-12-15T19:30:00",
+      "date": "2026-12-15",
+      "venue": "Realty ONE Group Sterling",
+      "address": "254 North 114th Street, Omaha, NE 68154",
+      "location": {
+        "lat": 41.2598194,
+        "lng": -96.0915235
+      },
+      "url": "https://www.eventbrite.com/e/subto-omaha-meetup-creative-real-estate-investing-tuesday-oct-20th-730pm-tickets-1982150337016",
+      "summary": "Ready to dive into the world of creative real estate investing? Join us at the SUBTO Omaha Meetup and learn all the tricks of the trade!",
+      "category": "real estate",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Low Gear Comedy - Open Mic at Chateau Vin",
+      "startISO": "2026-12-15T21:00:00",
+      "date": "2026-12-15",
+      "venue": "Chateau Vin",
+      "address": "220 South 31st Avenue #Apartment 3108, Omaha, NE 68131",
+      "location": {
+        "lat": 41.25803519999999,
+        "lng": -95.95979179999999
+      },
+      "url": "https://www.eventbrite.com/e/low-gear-comedy-open-mic-at-chateau-vin-tickets-2003945651388",
+      "summary": "Get ready to test your funniest jokes and catch some fresh laughs at this open mic comedy night.",
+      "category": "event",
+      "free": true,
+      "price": "Free"
+    }
+  ],
   "evergreen": [
     {
       "title": "Joslyn Art Museum",
