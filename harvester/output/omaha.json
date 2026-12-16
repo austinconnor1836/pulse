@@ -6,10 +6,10 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-15",
-    "tomorrow": "2026-12-15"
+    "today": "2026-12-16",
+    "tomorrow": "2026-12-16"
   },
-  "generatedAt": "2026-12-16T04:53:24.441Z",
+  "generatedAt": "2026-12-16T09:42:35.579Z",
   "counts": {
     "total": 3,
     "today": 3,
@@ -19,8 +19,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "2027 Spring UNO Art Gallery",
-      "startISO": "2026-12-15T00:00:00-06:00",
-      "date": "2026-12-15",
+      "startISO": "2026-12-16T00:00:00-06:00",
+      "date": "2026-12-16",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
@@ -36,8 +36,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "Cap Decorating and Commencement Cord Pick-Up",
-      "startISO": "2026-12-15T08:00:00-06:00",
-      "date": "2026-12-15",
+      "startISO": "2026-12-16T08:00:00-06:00",
+      "date": "2026-12-16",
       "venue": "Milo Bail Student Center",
       "address": "6203 University Dr N, Omaha, NE 68182",
       "location": {
@@ -53,8 +53,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "2026 Fall BFA Thesis & BASA Senior Exhibitions",
-      "startISO": "2026-12-15T10:00:00-06:00",
-      "date": "2026-12-15",
+      "startISO": "2026-12-16T10:00:00-06:00",
+      "date": "2026-12-16",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
