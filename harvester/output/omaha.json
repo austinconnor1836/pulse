@@ -6,21 +6,21 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-17",
-    "tomorrow": "2026-12-17"
+    "today": "2026-12-18",
+    "tomorrow": "2026-12-18"
   },
-  "generatedAt": "2026-12-18T01:14:39.495Z",
+  "generatedAt": "2026-12-18T16:32:11.369Z",
   "counts": {
-    "total": 3,
-    "today": 3,
-    "tomorrow": 3
+    "total": 1,
+    "today": 1,
+    "tomorrow": 1
   },
   "events": [
     {
       "source": "localist:events.unomaha.edu",
       "title": "2027 Spring UNO Art Gallery",
-      "startISO": "2026-12-17T00:00:00-06:00",
-      "date": "2026-12-17",
+      "startISO": "2026-12-18T00:00:00-06:00",
+      "date": "2026-12-18",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
@@ -30,40 +30,6 @@
       "url": "https://events.unomaha.edu/event/2027-spring-uno-art-gallery",
       "summary": "UNO ART GALLERY SPRING SCHEDULE\n\n \n\nJanuary 18–February 12\n\nNear and Far\n\nIn collaboration with UNL Ceramics & Sculpture Faculty and Graduates 🏛️\n\nArt Demos | ",
       "category": "exhibit",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Wrap & Sip: Holiday Gift Wrapping Night at Assemble",
-      "startISO": "2026-12-17T19:15:00",
-      "date": "2026-12-17",
-      "venue": "Assemble",
-      "address": "1440 S 13th St. Ste 104, Omaha, NE 68108",
-      "location": {
-        "lat": 41.2443895,
-        "lng": -95.93358409999999
-      },
-      "url": "https://www.eventbrite.com/e/wrap-sip-holiday-gift-wrapping-night-at-assemble-tickets-2006352799232",
-      "summary": "Skip wrapping on the floor! Free RSVP saves your table; $20 at the bar covers holiday or kraft paper, bow makers & ribbon. 18+ studio.",
-      "category": "christmas",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "A Christmas Carol Solo Performance Adaptation by Ben Beck",
-      "startISO": "2026-12-17T19:30:00",
-      "date": "2026-12-17",
-      "venue": "Yates Illuminates",
-      "address": "3260 Davenport Street, Omaha, NE 68131",
-      "location": {
-        "lat": 41.2621443,
-        "lng": -95.9605765
-      },
-      "url": "https://www.eventbrite.com/e/a-christmas-carol-solo-performance-adaptation-by-ben-beck-tickets-2004322786409",
-      "summary": "A Christmas Carol: Solo Performance Adaptation of Charles Dickens' Novel by Ben Beck",
-      "category": "event",
       "free": true,
       "price": "Free"
     }
