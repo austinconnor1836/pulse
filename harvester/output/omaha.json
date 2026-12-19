@@ -6,51 +6,16 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-18",
-    "tomorrow": "2026-12-18"
+    "today": "2026-12-19",
+    "tomorrow": "2026-12-19"
   },
-  "generatedAt": "2026-12-19T01:01:49.650Z",
+  "generatedAt": "2026-12-19T15:38:08.759Z",
   "counts": {
-    "total": 2,
-    "today": 2,
-    "tomorrow": 2
+    "total": 0,
+    "today": 0,
+    "tomorrow": 0
   },
-  "events": [
-    {
-      "source": "localist:events.unomaha.edu",
-      "title": "2027 Spring UNO Art Gallery",
-      "startISO": "2026-12-18T00:00:00-06:00",
-      "date": "2026-12-18",
-      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
-      "address": "6505 University Dr S, Omaha, NE 68182",
-      "location": {
-        "lat": 41.257991,
-        "lng": -96.012539
-      },
-      "url": "https://events.unomaha.edu/event/2027-spring-uno-art-gallery",
-      "summary": "UNO ART GALLERY SPRING SCHEDULE\n\n \n\nJanuary 18–February 12\n\nNear and Far\n\nIn collaboration with UNL Ceramics & Sculpture Faculty and Graduates 🏛️\n\nArt Demos | ",
-      "category": "exhibit",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Wrap & Sip: Holiday Gift Wrapping Night at Assemble",
-      "startISO": "2026-12-18T19:15:00",
-      "date": "2026-12-18",
-      "venue": "Assemble",
-      "address": "1440 S 13th St. Ste 104, Omaha, NE 68108",
-      "location": {
-        "lat": 41.2443895,
-        "lng": -95.93358409999999
-      },
-      "url": "https://www.eventbrite.com/e/wrap-sip-holiday-gift-wrapping-night-at-assemble-tickets-2006352807256",
-      "summary": "Skip wrapping on the floor! Free RSVP saves your table; $20 at the bar covers holiday or kraft paper, bow makers & ribbon. 18+ studio.",
-      "category": "christmas",
-      "free": true,
-      "price": "Free"
-    }
-  ],
+  "events": [],
   "evergreen": [
     {
       "title": "Joslyn Art Museum",
