@@ -6,16 +6,68 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-19",
-    "tomorrow": "2026-12-19"
+    "today": "2026-12-20",
+    "tomorrow": "2026-12-20"
   },
-  "generatedAt": "2026-12-20T00:29:48.872Z",
+  "generatedAt": "2026-12-20T15:54:17.518Z",
   "counts": {
-    "total": 0,
-    "today": 0,
-    "tomorrow": 0
+    "total": 3,
+    "today": 3,
+    "tomorrow": 3
   },
-  "events": [],
+  "events": [
+    {
+      "source": "eventbrite",
+      "title": "Elmwood Ward Sacrament meeting",
+      "startISO": "2026-12-20T10:30:00",
+      "date": "2026-12-20",
+      "venue": "The Church of Jesus Christ of Latter-day Saints",
+      "address": "11027 Martha Street, Omaha, NE 68144",
+      "location": {
+        "lat": 41.237226411493246,
+        "lng": -96.08391669400007
+      },
+      "url": "https://www.eventbrite.com/e/elmwood-ward-sacrament-meeting-tickets-2007432606966",
+      "summary": "Elmwood Ward Sacrament meeting",
+      "category": "religious/spiritual",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Eat. Watch. Empower.",
+      "startISO": "2026-12-20T12:00:00",
+      "date": "2026-12-20",
+      "venue": "Buffalo Wild Wings",
+      "address": "205 North 76th Street, Omaha, NE 68114",
+      "location": {
+        "lat": 41.2612464,
+        "lng": -96.03048439999999
+      },
+      "url": "https://www.eventbrite.com/e/eat-watch-empower-tickets-2001563257584",
+      "summary": "EAT • WATCH • EMPOWER! Join us every NFL Sunday at BWW & support youth!  Show your Teammate Card.  402-885-9898",
+      "category": "event",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Wrap & Sip: Holiday Gift Wrapping Night at Assemble",
+      "startISO": "2026-12-20T14:00:00",
+      "date": "2026-12-20",
+      "venue": "Assemble",
+      "address": "1440 S 13th St. Ste 104, Omaha, NE 68108",
+      "location": {
+        "lat": 41.2443895,
+        "lng": -95.93358409999999
+      },
+      "url": "https://www.eventbrite.com/e/wrap-sip-holiday-gift-wrapping-night-at-assemble-tickets-2006352816283",
+      "summary": "Skip wrapping on the floor! Free RSVP saves your table; $20 at the bar covers holiday or kraft paper, bow makers & ribbon. 18+ studio.",
+      "category": "christmas",
+      "free": true,
+      "price": "Free"
+    }
+  ],
   "evergreen": [
     {
       "title": "Joslyn Art Museum",
