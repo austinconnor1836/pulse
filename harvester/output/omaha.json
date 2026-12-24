@@ -9,11 +9,11 @@
     "today": "2026-12-23",
     "tomorrow": "2026-12-23"
   },
-  "generatedAt": "2026-12-23T17:40:14.686Z",
+  "generatedAt": "2026-12-24T02:15:59.216Z",
   "counts": {
-    "total": 10,
-    "today": 10,
-    "tomorrow": 10
+    "total": 2,
+    "today": 2,
+    "tomorrow": 2
   },
   "events": [
     {
@@ -35,125 +35,6 @@
     },
     {
       "source": "eventbrite",
-      "title": "No More Starbucks Lounges, Head To a Private Office, No Commitment Needed!",
-      "startISO": "2026-12-23T09:00:00",
-      "date": "2026-12-23",
-      "venue": "2111 S 67th St",
-      "address": "2111 South 67th Street, Omaha, NE 68106",
-      "location": {
-        "lat": 41.2396081,
-        "lng": -96.01422649999999
-      },
-      "url": "https://www.eventbrite.com/e/no-more-starbucks-lounges-head-to-a-private-office-no-commitment-needed-tickets-1979872179987",
-      "summary": "Grab your free private office spot with zero commitment—come check it out in person!",
-      "category": "real estate",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Zero Cost Coworking Desk, No Commitment Required!",
-      "startISO": "2026-12-23T09:00:00",
-      "date": "2026-12-23",
-      "venue": "1303 S 72nd St",
-      "address": "1303 South 72nd Street Suite 209, Omaha, NE 68106",
-      "location": {
-        "lat": 41.2463221,
-        "lng": -96.02298859999999
-      },
-      "url": "https://www.eventbrite.com/e/zero-cost-coworking-desk-no-commitment-required-tickets-1979871579190",
-      "summary": "Try us out for a day! Experience the vibe, the perks, and the amazing workspace we offer! FREE trial, FULL experience, and ZERO pressure!",
-      "category": "startups & small business",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "First Student Plattsmouth, NE - Walk-in Wednesdays",
-      "startISO": "2026-12-23T10:00:00",
-      "date": "2026-12-23",
-      "venue": "1100 Race St",
-      "address": "1100 Race Street, Plattsmouth, NE 68048",
-      "location": {
-        "lat": 40.9886944,
-        "lng": -95.8941704
-      },
-      "url": "https://www.eventbrite.com/e/first-student-plattsmouth-ne-walk-in-wednesdays-tickets-2004790020920",
-      "summary": "Join us in Plattsmouth for Walk-in Wednesdays - an informative event where you can meet our team, tour our facilities, and learn more!",
-      "category": "city/town",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Wrap & Sip: Holiday Gift Wrapping Night at Assemble",
-      "startISO": "2026-12-23T11:00:00",
-      "date": "2026-12-23",
-      "venue": "Assemble",
-      "address": "1440 S 13th St. Ste 104, Omaha, NE 68108",
-      "location": {
-        "lat": 41.2443895,
-        "lng": -95.93358409999999
-      },
-      "url": "https://www.eventbrite.com/e/wrap-sip-holiday-gift-wrapping-night-at-assemble-tickets-2006353015880",
-      "summary": "Skip wrapping on the floor! Free RSVP saves your table; $20 at the bar covers holiday or kraft paper, bow makers & ribbon. 18+ studio.",
-      "category": "christmas",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Noonshiners Toastmasters Club Meeting",
-      "startISO": "2026-12-23T12:00:00",
-      "date": "2026-12-23",
-      "venue": "Noonshiners Toastmasters Club",
-      "address": "2201 South 132nd Street, Omaha, NE 68144",
-      "location": {
-        "lat": 41.2383091,
-        "lng": -96.118719
-      },
-      "url": "https://www.eventbrite.com/e/noonshiners-toastmasters-club-meeting-tickets-1985146471535",
-      "summary": "Come check out this Millard-area Toastmasters Club: Noonshiners. We meet each Wednesday at 12 p.m. / Noon. All are welcome!!",
-      "category": "career",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Broadmoor Hills Resident Yoga",
-      "startISO": "2026-12-23T18:00:00",
-      "date": "2026-12-23",
-      "venue": "Broadmoor Hills",
-      "address": "18510 Capitol Court, Omaha, NE 68022",
-      "location": {
-        "lat": 41.2608652,
-        "lng": -96.20334470000002
-      },
-      "url": "https://www.eventbrite.com/e/broadmoor-hills-resident-yoga-tickets-2003633402443",
-      "summary": "Studio Two x Broadmoor Hills Resident Yoga - Recurring Link to book!",
-      "category": "event",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Monthly Public Art Critique- December 2026",
-      "startISO": "2026-12-23T19:00:00",
-      "date": "2026-12-23",
-      "venue": "Radial Arts Center",
-      "address": "5915 Maple Street, Omaha, NE 68104",
-      "location": {
-        "lat": 41.2847291,
-        "lng": -96.0042053
-      },
-      "url": "https://www.eventbrite.com/e/monthly-public-art-critique-december-2026-tickets-2006359267579",
-      "summary": "Bring visual art for peer feedback at Radial Arts Center every 4th Wednesday at 7pm; all skill levels welcome, pay what you can.",
-      "category": "fine art",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
       "title": "LOVB Nebraska Volleyball Games",
       "startISO": "2026-12-23T19:00:00",
       "date": "2026-12-23",
@@ -166,23 +47,6 @@
       "url": "https://www.eventbrite.com/e/lovb-nebraska-volleyball-games-tickets-2007476145190",
       "summary": "Thanks to a generous donor, you have the opportunity to take your Little to a LOVB Volleyball game in Omaha.",
       "category": "volleyball",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Regional Comedy Showcase - Presented by Quik Draw Comedy at Chateau Vin",
-      "startISO": "2026-12-23T21:00:00",
-      "date": "2026-12-23",
-      "venue": "Chateau Vin",
-      "address": "220 South 31st Avenue #Apartment 3108, Omaha, NE 68131",
-      "location": {
-        "lat": 41.25803519999999,
-        "lng": -95.95979179999999
-      },
-      "url": "https://www.eventbrite.com/e/regional-comedy-showcase-presented-by-quik-draw-comedy-at-chateau-vin-tickets-2003945978366",
-      "summary": "Get ready to laugh out loud with the funniest regional comics bringing their best jokes to the stage!",
-      "category": "comedy",
       "free": true,
       "price": "Free"
     }
