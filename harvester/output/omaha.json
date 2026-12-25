@@ -9,11 +9,11 @@
     "today": "2026-12-24",
     "tomorrow": "2026-12-24"
   },
-  "generatedAt": "2026-12-24T17:29:00.192Z",
+  "generatedAt": "2026-12-25T02:11:13.845Z",
   "counts": {
-    "total": 3,
-    "today": 3,
-    "tomorrow": 3
+    "total": 1,
+    "today": 1,
+    "tomorrow": 1
   },
   "events": [
     {
@@ -30,40 +30,6 @@
       "url": "https://events.unomaha.edu/event/2027-spring-uno-art-gallery",
       "summary": "UNO ART GALLERY SPRING SCHEDULE\n\n \n\nJanuary 18–February 12\n\nNear and Far\n\nIn collaboration with UNL Ceramics & Sculpture Faculty and Graduates 🏛️\n\nArt Demos | ",
       "category": "exhibit",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Holiday Event at Boost Mobile Council Bluffs",
-      "startISO": "2026-12-24T12:00:00",
-      "date": "2026-12-24",
-      "venue": "Boost Mobile",
-      "address": "2600 W Broadway, Council Bluffs, IA 51501",
-      "location": {
-        "lat": 41.2622101,
-        "lng": -95.8847909
-      },
-      "url": "https://www.eventbrite.com/e/holiday-event-at-boost-mobile-council-bluffs-tickets-2006304098567",
-      "summary": "Holiday fun for the whole family at Boost Mobile Council Bluffs, Thu Dec 24, 12 PM to 4 PM.",
-      "category": "christmas",
-      "free": true,
-      "price": "Free"
-    },
-    {
-      "source": "eventbrite",
-      "title": "Van Haaften family",
-      "startISO": "2026-12-24T15:30:00",
-      "date": "2026-12-24",
-      "venue": "The Church of Jesus Christ of Latter-day Saints",
-      "address": "2210 Harlan Drive, Bellevue, NE 68005",
-      "location": {
-        "lat": 41.140674021450046,
-        "lng": -95.9183345165082
-      },
-      "url": "https://www.eventbrite.com/e/van-haaften-family-tickets-2004827674543",
-      "summary": "Van Haaften family",
-      "category": "religious/spiritual",
       "free": true,
       "price": "Free"
     }
