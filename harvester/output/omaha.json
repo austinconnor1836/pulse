@@ -6,34 +6,16 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-24",
-    "tomorrow": "2026-12-24"
+    "today": "2026-12-25",
+    "tomorrow": "2026-12-25"
   },
-  "generatedAt": "2026-12-25T02:11:13.845Z",
+  "generatedAt": "2026-12-25T17:26:32.199Z",
   "counts": {
-    "total": 1,
-    "today": 1,
-    "tomorrow": 1
+    "total": 0,
+    "today": 0,
+    "tomorrow": 0
   },
-  "events": [
-    {
-      "source": "localist:events.unomaha.edu",
-      "title": "2027 Spring UNO Art Gallery",
-      "startISO": "2026-12-24T00:00:00-06:00",
-      "date": "2026-12-24",
-      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
-      "address": "6505 University Dr S, Omaha, NE 68182",
-      "location": {
-        "lat": 41.257991,
-        "lng": -96.012539
-      },
-      "url": "https://events.unomaha.edu/event/2027-spring-uno-art-gallery",
-      "summary": "UNO ART GALLERY SPRING SCHEDULE\n\n \n\nJanuary 18–February 12\n\nNear and Far\n\nIn collaboration with UNL Ceramics & Sculpture Faculty and Graduates 🏛️\n\nArt Demos | ",
-      "category": "exhibit",
-      "free": true,
-      "price": "Free"
-    }
-  ],
+  "events": [],
   "evergreen": [
     {
       "title": "Joslyn Art Museum",
