@@ -6,21 +6,21 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-28",
-    "tomorrow": "2026-12-28"
+    "today": "2026-12-29",
+    "tomorrow": "2026-12-29"
   },
-  "generatedAt": "2026-12-29T04:07:49.803Z",
+  "generatedAt": "2026-12-29T18:24:35.472Z",
   "counts": {
-    "total": 1,
-    "today": 1,
-    "tomorrow": 1
+    "total": 3,
+    "today": 3,
+    "tomorrow": 3
   },
   "events": [
     {
       "source": "localist:events.unomaha.edu",
       "title": "2027 Spring UNO Art Gallery",
-      "startISO": "2026-12-28T00:00:00-06:00",
-      "date": "2026-12-28",
+      "startISO": "2026-12-29T00:00:00-06:00",
+      "date": "2026-12-29",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
@@ -30,6 +30,40 @@
       "url": "https://events.unomaha.edu/event/2027-spring-uno-art-gallery",
       "summary": "UNO ART GALLERY SPRING SCHEDULE\n\n \n\nJanuary 18–February 12\n\nNear and Far\n\nIn collaboration with UNL Ceramics & Sculpture Faculty and Graduates 🏛️\n\nArt Demos | ",
       "category": "exhibit",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Bunco Night",
+      "startISO": "2026-12-29T18:00:00",
+      "date": "2026-12-29",
+      "venue": "1406 S 13th St",
+      "address": "1406 South 13th Street, Omaha, NE 68108",
+      "location": {
+        "lat": 41.2453612,
+        "lng": -95.9335167
+      },
+      "url": "https://www.eventbrite.com/e/bunco-night-tickets-1981966952508",
+      "summary": "Get ready for an evening of laughs, friendly competition, and lots of dice rolling! Join us every Tuesday for a Bunco Game Night Tournament.",
+      "category": "gaming",
+      "free": true,
+      "price": "Free"
+    },
+    {
+      "source": "eventbrite",
+      "title": "Could Chiropractic Care Help You Feel Better?",
+      "startISO": "2026-12-29T18:00:00",
+      "date": "2026-12-29",
+      "venue": "Green Chiropractic  West Omaha",
+      "address": "18460 Wright St, Omaha, NE 68130",
+      "location": {
+        "lat": 41.23341,
+        "lng": -96.20347800000002
+      },
+      "url": "https://www.eventbrite.com/e/could-chiropractic-care-help-you-feel-better-tickets-2006847985347",
+      "summary": "Understanding Headaches, Migraines, Back Pain, Sciatica & POTS",
+      "category": "event",
       "free": true,
       "price": "Free"
     }
