@@ -6,10 +6,10 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2026-12-30",
-    "tomorrow": "2026-12-30"
+    "today": "2026-12-31",
+    "tomorrow": "2026-12-31"
   },
-  "generatedAt": "2026-12-31T02:11:56.163Z",
+  "generatedAt": "2026-12-31T18:18:56.549Z",
   "counts": {
     "total": 1,
     "today": 1,
@@ -19,8 +19,8 @@
     {
       "source": "localist:events.unomaha.edu",
       "title": "2027 Spring UNO Art Gallery",
-      "startISO": "2026-12-30T00:00:00-06:00",
-      "date": "2026-12-30",
+      "startISO": "2026-12-31T00:00:00-06:00",
+      "date": "2026-12-31",
       "venue": "UNO Art Gallery in the Weber Fine Arts Building",
       "address": "6505 University Dr S, Omaha, NE 68182",
       "location": {
