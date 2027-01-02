@@ -6,10 +6,10 @@
     "lng": -95.9345
   },
   "window": {
-    "today": "2027-01-01",
-    "tomorrow": "2027-01-01"
+    "today": "2027-01-02",
+    "tomorrow": "2027-01-02"
   },
-  "generatedAt": "2027-01-02T02:26:01.244Z",
+  "generatedAt": "2027-01-02T17:12:42.928Z",
   "counts": {
     "total": 1,
     "today": 1,
@@ -18,18 +18,18 @@
   "events": [
     {
       "source": "localist:events.unomaha.edu",
-      "title": "2027 Spring UNO Art Gallery",
-      "startISO": "2027-01-01T00:00:00-06:00",
-      "date": "2027-01-01",
-      "venue": "UNO Art Gallery in the Weber Fine Arts Building",
-      "address": "6505 University Dr S, Omaha, NE 68182",
+      "title": "Faculty and Staff Winter Wellness Challenge: January 2 - 16",
+      "startISO": "2027-01-02T00:00:00-06:00",
+      "date": "2027-01-02",
+      "venue": "Health & Kinesiology",
+      "address": "6323 Maverick Plaza, Omaha, NE 68182",
       "location": {
-        "lat": 41.257991,
-        "lng": -96.012539
+        "lat": 41.256945,
+        "lng": -96.009462
       },
-      "url": "https://events.unomaha.edu/event/2027-spring-uno-art-gallery",
-      "summary": "UNO ART GALLERY SPRING SCHEDULE\n\n \n\nJanuary 18–February 12\n\nNear and Far\n\nIn collaboration with UNL Ceramics & Sculpture Faculty and Graduates 🏛️\n\nArt Demos | ",
-      "category": "exhibit",
+      "url": "https://events.unomaha.edu/event/faculty-and-staff-winter-wellness-challenge-january-2nd-16th",
+      "summary": "Winter Wellness Challenge\n\nFree Access: January 2 – January 16, 2027\n\nStart the new year feeling energized and motivated with our Winter Wellness Challenge! Enj",
+      "category": "maverick life",
       "free": true,
       "price": "Free"
     }
